@@ -1,0 +1,515 @@
+{
+  "ok": true,
+  "dataMode": "cached-real",
+  "capturedAt": "2026-05-11T23:50:49.614Z",
+  "source": "birdeye-live",
+  "tokens": [
+    {
+      "address": "3MeeFD7vdZDZiCZo5F2dqwtGPnP8JU93kyKMhHa8pump",
+      "symbol": "lockr",
+      "name": "lockr",
+      "chain": "solana",
+      "ageMinutes": 0,
+      "verdict": "CAUTION",
+      "score": 67,
+      "rawWeightedScore": 66.5,
+      "confidence": "low",
+      "scores": {
+        "security": {
+          "label": "Security",
+          "score": 50,
+          "evidence": [
+            "Security endpoint data unavailable"
+          ],
+          "warnings": [
+            "Security evidence is incomplete."
+          ]
+        },
+        "holder": {
+          "label": "Holder Context",
+          "score": 100,
+          "evidence": [],
+          "warnings": []
+        },
+        "tradeFlow": {
+          "label": "Trade Flow",
+          "score": 50,
+          "evidence": [
+            "Trade flow data unavailable"
+          ],
+          "warnings": [
+            "Trade sample is thin."
+          ]
+        },
+        "pumpClean": {
+          "label": "PumpClean",
+          "score": 70,
+          "evidence": [
+            "Liquidity: $2922"
+          ],
+          "warnings": [
+            "Low liquidity relative to volume",
+            "Loud volume, weak price response."
+          ]
+        }
+      },
+      "reasons": [
+        "Loud volume, weak price response.",
+        "Trade sample is thin.",
+        "Confidence reduced due to missing data."
+      ],
+      "warnings": [
+        "Security evidence is incomplete.",
+        "Trade sample is thin.",
+        "Low liquidity relative to volume",
+        "Loud volume, weak price response.",
+        "Confidence reduced due to missing data."
+      ],
+      "flags": [],
+      "endpointStatus": {
+        "NEW_LISTINGS": {
+          "ok": true,
+          "status": 200,
+          "message": "OK"
+        },
+        "TOKEN_OVERVIEW": {
+          "ok": true,
+          "status": 200,
+          "message": "OK"
+        },
+        "TOKEN_HOLDERS": {
+          "ok": true,
+          "status": 200,
+          "message": "OK"
+        },
+        "TOKEN_TXS_V3": {
+          "ok": false,
+          "status": 429,
+          "message": "Rate Limited"
+        },
+        "TOKEN_SECURITY": {
+          "ok": false,
+          "status": 401,
+          "message": "Missing/Invalid API Key"
+        }
+      },
+      "evidence": [
+        {
+          "label": "Security Data",
+          "value": "Missing"
+        }
+      ],
+      "capturedAt": "2026-05-11T23:50:49.614Z",
+      "dataMode": "cached-real"
+    },
+    {
+      "address": "9HyJzPvJN4av9B6kCMqVqvUFkoAGzoR7Wdw5EvuSpump",
+      "symbol": "aussie",
+      "name": "aussie",
+      "chain": "solana",
+      "ageMinutes": 0,
+      "verdict": "CAUTION",
+      "score": 67,
+      "rawWeightedScore": 66.5,
+      "confidence": "low",
+      "scores": {
+        "security": {
+          "label": "Security",
+          "score": 50,
+          "evidence": [
+            "Security endpoint data unavailable"
+          ],
+          "warnings": [
+            "Security evidence is incomplete."
+          ]
+        },
+        "holder": {
+          "label": "Holder Context",
+          "score": 100,
+          "evidence": [],
+          "warnings": []
+        },
+        "tradeFlow": {
+          "label": "Trade Flow",
+          "score": 50,
+          "evidence": [
+            "Trade flow data unavailable"
+          ],
+          "warnings": [
+            "Trade sample is thin."
+          ]
+        },
+        "pumpClean": {
+          "label": "PumpClean",
+          "score": 70,
+          "evidence": [
+            "Liquidity: $2852"
+          ],
+          "warnings": [
+            "Low liquidity relative to volume",
+            "Loud volume, weak price response."
+          ]
+        }
+      },
+      "reasons": [
+        "Loud volume, weak price response.",
+        "Trade sample is thin.",
+        "Confidence reduced due to missing data."
+      ],
+      "warnings": [
+        "Security evidence is incomplete.",
+        "Trade sample is thin.",
+        "Low liquidity relative to volume",
+        "Loud volume, weak price response.",
+        "Confidence reduced due to missing data."
+      ],
+      "flags": [],
+      "endpointStatus": {
+        "NEW_LISTINGS": {
+          "ok": true,
+          "status": 200,
+          "message": "OK"
+        },
+        "TOKEN_OVERVIEW": {
+          "ok": true,
+          "status": 200,
+          "message": "OK"
+        },
+        "TOKEN_HOLDERS": {
+          "ok": true,
+          "status": 200,
+          "message": "OK"
+        },
+        "TOKEN_TXS_V3": {
+          "ok": false,
+          "status": 429,
+          "message": "Rate Limited"
+        },
+        "TOKEN_SECURITY": {
+          "ok": false,
+          "status": 401,
+          "message": "Missing/Invalid API Key"
+        }
+      },
+      "evidence": [
+        {
+          "label": "Security Data",
+          "value": "Missing"
+        }
+      ],
+      "capturedAt": "2026-05-11T23:50:49.614Z",
+      "dataMode": "cached-real"
+    },
+    {
+      "address": "2FC94nY1hNCDuyy2VMdnicZtw1PyKCPfaaT8LhkBpump",
+      "symbol": "frank",
+      "name": "eat a frank ong",
+      "chain": "solana",
+      "ageMinutes": 0,
+      "verdict": "CAUTION",
+      "score": 79,
+      "rawWeightedScore": 79,
+      "confidence": "low",
+      "scores": {
+        "security": {
+          "label": "Security",
+          "score": 50,
+          "evidence": [
+            "Security endpoint data unavailable"
+          ],
+          "warnings": [
+            "Security evidence is incomplete."
+          ]
+        },
+        "holder": {
+          "label": "Holder Context",
+          "score": 100,
+          "evidence": [],
+          "warnings": []
+        },
+        "tradeFlow": {
+          "label": "Trade Flow",
+          "score": 100,
+          "evidence": [
+            "Analyzed 30 trades",
+            "Usable trade sample",
+            "Buy Vol: $0, Sell Vol: $0",
+            "Buys: 20, Sells: 10",
+            "Buy/sell flow is not severely imbalanced"
+          ],
+          "warnings": []
+        },
+        "pumpClean": {
+          "label": "PumpClean",
+          "score": 70,
+          "evidence": [
+            "Liquidity: $3072"
+          ],
+          "warnings": [
+            "Low liquidity relative to volume",
+            "Loud volume, weak price response."
+          ]
+        }
+      },
+      "reasons": [
+        "Loud volume, weak price response.",
+        "Confidence reduced due to missing data.",
+        "Security evidence is incomplete."
+      ],
+      "warnings": [
+        "Security evidence is incomplete.",
+        "Low liquidity relative to volume",
+        "Loud volume, weak price response.",
+        "Confidence reduced due to missing data."
+      ],
+      "flags": [],
+      "endpointStatus": {
+        "NEW_LISTINGS": {
+          "ok": true,
+          "status": 200,
+          "message": "OK"
+        },
+        "TOKEN_OVERVIEW": {
+          "ok": true,
+          "status": 200,
+          "message": "OK"
+        },
+        "TOKEN_HOLDERS": {
+          "ok": true,
+          "status": 200,
+          "message": "OK"
+        },
+        "TOKEN_TXS_V3": {
+          "ok": true,
+          "status": 200,
+          "message": "OK"
+        },
+        "TOKEN_SECURITY": {
+          "ok": false,
+          "status": 401,
+          "message": "Missing/Invalid API Key"
+        }
+      },
+      "evidence": [
+        {
+          "label": "Security Data",
+          "value": "Missing"
+        },
+        {
+          "label": "Trade Sample",
+          "value": 30
+        }
+      ],
+      "capturedAt": "2026-05-11T23:50:49.614Z",
+      "dataMode": "cached-real"
+    },
+    {
+      "address": "CMQWAcC6rtWjsr4bfVy5P5UGtC3csuMZrVfDr3h7pump",
+      "symbol": "Uh-oh",
+      "name": "Missed me",
+      "chain": "solana",
+      "ageMinutes": 0,
+      "verdict": "CAUTION",
+      "score": 79,
+      "rawWeightedScore": 79,
+      "confidence": "low",
+      "scores": {
+        "security": {
+          "label": "Security",
+          "score": 50,
+          "evidence": [
+            "Security endpoint data unavailable"
+          ],
+          "warnings": [
+            "Security evidence is incomplete."
+          ]
+        },
+        "holder": {
+          "label": "Holder Context",
+          "score": 100,
+          "evidence": [],
+          "warnings": []
+        },
+        "tradeFlow": {
+          "label": "Trade Flow",
+          "score": 100,
+          "evidence": [
+            "Analyzed 29 trades",
+            "Usable trade sample",
+            "Buy Vol: $0, Sell Vol: $0",
+            "Buys: 15, Sells: 14",
+            "Buy/sell flow is not severely imbalanced"
+          ],
+          "warnings": []
+        },
+        "pumpClean": {
+          "label": "PumpClean",
+          "score": 70,
+          "evidence": [
+            "Liquidity: $3286"
+          ],
+          "warnings": [
+            "Low liquidity relative to volume",
+            "Loud volume, weak price response."
+          ]
+        }
+      },
+      "reasons": [
+        "Loud volume, weak price response.",
+        "Confidence reduced due to missing data.",
+        "Security evidence is incomplete."
+      ],
+      "warnings": [
+        "Security evidence is incomplete.",
+        "Low liquidity relative to volume",
+        "Loud volume, weak price response.",
+        "Confidence reduced due to missing data."
+      ],
+      "flags": [],
+      "endpointStatus": {
+        "NEW_LISTINGS": {
+          "ok": true,
+          "status": 200,
+          "message": "OK"
+        },
+        "TOKEN_OVERVIEW": {
+          "ok": true,
+          "status": 200,
+          "message": "OK"
+        },
+        "TOKEN_HOLDERS": {
+          "ok": true,
+          "status": 200,
+          "message": "OK"
+        },
+        "TOKEN_TXS_V3": {
+          "ok": true,
+          "status": 200,
+          "message": "OK"
+        },
+        "TOKEN_SECURITY": {
+          "ok": false,
+          "status": 401,
+          "message": "Missing/Invalid API Key"
+        }
+      },
+      "evidence": [
+        {
+          "label": "Security Data",
+          "value": "Missing"
+        },
+        {
+          "label": "Trade Sample",
+          "value": 29
+        }
+      ],
+      "capturedAt": "2026-05-11T23:50:49.614Z",
+      "dataMode": "cached-real"
+    },
+    {
+      "address": "2XCqCxWNU2r44ZsRsHw66MMaKLYGrkcy7iMVjzfqpump",
+      "symbol": "RKC",
+      "name": "Roaring Kitty",
+      "chain": "solana",
+      "ageMinutes": 0,
+      "verdict": "CAUTION",
+      "score": 78,
+      "rawWeightedScore": 77.5,
+      "confidence": "low",
+      "scores": {
+        "security": {
+          "label": "Security",
+          "score": 50,
+          "evidence": [
+            "Security endpoint data unavailable"
+          ],
+          "warnings": [
+            "Security evidence is incomplete."
+          ]
+        },
+        "holder": {
+          "label": "Holder Context",
+          "score": 100,
+          "evidence": [],
+          "warnings": []
+        },
+        "tradeFlow": {
+          "label": "Trade Flow",
+          "score": 70,
+          "evidence": [
+            "Analyzed 0 trades",
+            "Buy Vol: $0, Sell Vol: $0",
+            "Buys: 0, Sells: 0"
+          ],
+          "warnings": [
+            "Trade sample is thin."
+          ]
+        },
+        "pumpClean": {
+          "label": "PumpClean",
+          "score": 100,
+          "evidence": [
+            "Liquidity: $0",
+            "Liquidity supports short-term volume"
+          ],
+          "warnings": []
+        }
+      },
+      "reasons": [
+        "Trade sample is thin.",
+        "Confidence reduced due to missing data.",
+        "Security evidence is incomplete."
+      ],
+      "warnings": [
+        "Security evidence is incomplete.",
+        "Trade sample is thin.",
+        "Confidence reduced due to missing data."
+      ],
+      "flags": [],
+      "endpointStatus": {
+        "NEW_LISTINGS": {
+          "ok": true,
+          "status": 200,
+          "message": "OK"
+        },
+        "TOKEN_OVERVIEW": {
+          "ok": true,
+          "status": 200,
+          "message": "OK"
+        },
+        "TOKEN_HOLDERS": {
+          "ok": true,
+          "status": 200,
+          "message": "OK"
+        },
+        "TOKEN_TXS_V3": {
+          "ok": true,
+          "status": 200,
+          "message": "OK"
+        },
+        "TOKEN_SECURITY": {
+          "ok": false,
+          "status": 401,
+          "message": "Missing/Invalid API Key"
+        }
+      },
+      "evidence": [
+        {
+          "label": "Security Data",
+          "value": "Missing"
+        }
+      ],
+      "capturedAt": "2026-05-11T23:50:49.614Z",
+      "dataMode": "cached-real"
+    }
+  ],
+  "warnings": [
+    "Trades failed for lockr: Rate Limited",
+    "Security failed for lockr: Missing/Invalid API Key",
+    "Trades failed for aussie: Rate Limited",
+    "Security failed for aussie: Missing/Invalid API Key",
+    "Security failed for frank: Missing/Invalid API Key",
+    "Security failed for Uh-oh: Missing/Invalid API Key",
+    "Security failed for RKC: Missing/Invalid API Key"
+  ]
+}

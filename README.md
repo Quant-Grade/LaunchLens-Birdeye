@@ -1,166 +1,39 @@
-# LaunchLens — Birdeye-Powered Solana Launch Radar
+![Quant-Grade · LaunchLens · Listing → Score evidence → Review limits](docs/quant-grade.svg)
 
-Badges/stack line:
-Next.js · TypeScript · Tailwind · Birdeye Data API · Solana
+# Quant-Grade · LaunchLens
 
-Tagline:
-Receipts, not vibes.
+The busiest new listing can also be the hardest to judge. LaunchLens shows what drove a Solana token’s screening label, which Birdeye responses arrived and where evidence is thin.
 
-LaunchLens is a Birdeye-powered Solana new-token watchability radar. It scans fresh Solana launches and converts available Birdeye data into explainable WATCH / CAUTION / AVOID cards with score breakdowns, confidence, warnings, and evidence receipts.
+## Read a card
 
-Important:
-Do not claim tokens are safe.
-Do not claim scams/rugs.
-Do not predict price.
-Do not give buy/sell advice.
+A burst of activity can raise a score while a thin trade sample lowers confidence. Open the [evidence drawer](components/EvidenceDrawer.tsx) to see the warnings and the limits applied to the result.
 
-## 1. Overview
-New-token feeds are noisy. LaunchLens reduces that noise into cautious launch-quality triage. Each card is explainable and receipt-backed. It is not a generic token dashboard, nor is it a trading signal engine.
+| Label | How to read it |
+| --- | --- |
+| WATCH | The listing clears the current screening rules for further research. |
+| CAUTION | An activity measure looks interesting, but another measure or a coverage gap limits the result. |
+| AVOID | A screening rule or a low score removes the listing from the watch list. |
 
-## 2. Why It Exists
-Most new-token tools show raw listings, volume, and price movement. LaunchLens asks a more useful question:
-“Is this launch worth watching, structurally fragile, or too weak/noisy to trust from the available evidence?”
+These labels describe a research filter. They cannot establish token safety, fraud or future price direction.
 
-## 3. Core Verdicts
-| Verdict | Meaning |
-|---|---|
-| **WATCH** | Worth monitoring based on currently available evidence. |
-| **CAUTION** | Interesting activity, but structural weaknesses or missing data exist. |
-| **AVOID** | Major visible weakness, thin evidence, or poor launch-quality conditions. |
+## Explore the saved scan first
 
-WATCH does not mean safe.
-AVOID does not mean scam.
-LaunchLens does not predict price.
+Use Node.js and npm from the repository root.
 
-## 4. Watchability Score
-LaunchLens Score = Security × 0.30 + Holder Context × 0.25 + Trade Flow × 0.25 + PumpClean × 0.20
-
-- **Security**: token security evidence and endpoint availability
-- **Holder Context**: holder concentration and distribution quality
-- **Trade Flow**: recent trade sample, buy/sell imbalance, thinness
-- **PumpClean**: whether movement is supported or just loud/fragile
-
-## 5. Verdict Law
-Caps applied:
-- Security score < 35 caps to AVOID
-- Holder Context score < 30 caps to AVOID
-- Trade Flow score < 30 caps to AVOID
-- Low confidence cannot become WATCH
-- Sell-heavy flow cannot remain WATCH; it caps to CAUTION
-- Missing data lowers confidence and remains visible
-
-## 6. Active-but-Fragile
-Active-but-Fragile means a token has elevated activity, but liquidity, holder context, trade flow, or movement quality does not support a clean watch verdict.
-
-Examples:
-- loud volume, weak price response
-- thin trade sample
-- holder concentration weakness
-- missing or plan-limited security endpoint
-- sell-heavy recent flow
-
-## 7. Evidence Drawer
-Every card includes:
-- endpoint status
-- evidence receipts
-- warnings
-- confidence
-- caps applied
-- timestamp
-- missing-data notes
-
-## 8. Data Modes
-- `live` = current Birdeye scan
-- `cached-real` = saved output from a successful live Birdeye scan
-- `empty-cache` = no real cached scan exists yet
-- `error` = live scan failed or unavailable
-
-`?demo=true` uses cached-real data and never calls Birdeye.
-
-## 9. Birdeye Endpoints Used
-- `/defi/v2/tokens/new_listing`
-- `/defi/token_overview`
-- `/defi/v3/token/holder`
-- `/defi/v3/token/txs`
-- `/defi/token_security` optional / may be plan-limited
-- `/defi/ohlcv` optional fallback
-
-LaunchLens is designed for Birdeye Standard/free constraints with a 1 request/second throttle and cached scan behavior.
-
-## 10. Current Verified Status
-- Live Birdeye key accepted locally
-- 5 real Solana new listings scored
-- cached-real payload captured
-- `/?demo=true` renders cached real cards
-- scoring smoke test passes
-- production build passes
-- final state: DEPLOY_READY_LIVE_AND_CACHED
-
-## 11. Local Setup
-```bash
-npm install
-```
-create `.env.local`
-add `BIRDEYE_API_KEY=your_key_here`
-```bash
+```sh
+npm ci
 npm run dev
 ```
-open `http://localhost:3000`
 
-Routes:
-- `/`
-- `/?demo=true`
-- `/api/scan`
-- `/api/scan?demo=true`
+Open `/?demo=true` on the local development server. The [scan route](app/api/scan/route.ts) reads the saved example without calling Birdeye. A missing cache should produce an empty state. For a live scan, provide `BIRDEYE_API_KEY` on the server through an untracked local environment file. Keep it out of browser code.
 
-## 12. Environment Variables
-| Variable | Description |
-|---|---|
-| BIRDEYE_API_KEY | required for live scan — server-only |
+## Inspect the decision
 
-Warnings:
-- never use `NEXT_PUBLIC_BIRDEYE_API_KEY`
-- never commit `.env.local`
-- never print keys
+- [Scoring model](docs/SCORING_MODEL.md) and [verdict rules](lib/scoring/verdictLaw.ts) explain why an aggregate score can be capped.
+- [Data modes](docs/DATA_MODE_RULES.md) distinguish a cached result from a fresh scan.
+- [Smoke cases](lib/scoring/scoringSmokeTest.ts) illustrate edge conditions. Run `npx tsx lib/scoring/scoringSmokeTest.ts` after installing the development tools.
+- [Deployment notes](docs/DEPLOYMENT.md) cover the server configuration. Provider availability and plan limits can change.
 
-## 13. Scripts
-- `npm run dev`
-- `npm run build`
-- `npx tsx lib/scoring/scoringSmokeTest.ts`
+---
 
-## 14. Deployment
-- deploy to Vercel
-- add `BIRDEYE_API_KEY` in Vercel Environment Variables
-- test `/api/scan`
-- test `/?demo=true`
-
-## 15. Screenshots
-- [hero/feed]
-- [token cards]
-- [evidence drawer]
-- [cached-real banner]
-- [scoring explanation]
-- [mobile view]
-
-## 16. Limitations
-- not financial advice
-- not a price predictor
-- not a buy/sell engine
-- endpoint access can vary by Birdeye plan
-- security endpoint may be unavailable on free/standard plan
-- missing data lowers confidence
-- new-token data can be incomplete/noisy
-
-## 17. Tech Stack
-- Next.js App Router
-- TypeScript
-- Tailwind CSS
-- Birdeye API
-- JSON cached-real demo mode
-- Vercel-compatible server routes
-
-## 18. Project Status
-Production-ready for demo deployment after Vercel environment variable setup.
-
-## 19. License
-License pending.
+[RaveBear · Quant-Grade](https://github.com/Quant-Grade) · [Illustrated field guide](https://github.com/Quant-Grade/Quant-Grade/blob/main/projects/README.md)

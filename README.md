@@ -1,8 +1,20 @@
-![Quant-Grade · LaunchLens · Listing → Score evidence → Review limits](docs/quant-grade.svg)
+# LaunchLens
 
-# Quant-Grade · LaunchLens
+[Quant-Grade](https://github.com/Quant-Grade)  /  [Field guide](https://github.com/Quant-Grade/Quant-Grade/blob/main/projects/README.md)  /  Listing research
 
-The busiest new listing can also be the hardest to judge. LaunchLens shows what drove a Solana token’s screening label, which Birdeye responses arrived and where evidence is thin.
+LaunchLens is a Solana listing research interface. I built the evidence drawer around a basic screening problem. A busy market can have a thin or incomplete sample behind it.
+
+[**Open the source**](components/EvidenceDrawer.tsx) · [Run locally](#explore-the-saved-scan-first)
+
+## Activity and confidence can disagree
+
+The data mode travels with the scan. A saved observation can help review yesterday’s result even if the provider cannot answer today. A fixture cannot stand in for a live scan.
+
+![Provider → Scan mode → Evidence → Label. High activity. Thin evidence. Keep the warning.](docs/decision.svg)
+
+**Public web app with saved-scan mode.** The examples below can be inspected independently of a live service.
+
+**Check the boundary.** Compare the same card with and without a required response. The question is which limitation reaches the reader, even when the headline score still looks plausible.
 
 ## Read a card
 
@@ -15,6 +27,8 @@ A burst of activity can raise a score while a thin trade sample lowers confidenc
 | AVOID | A screening rule or a low score removes the listing from the watch list. |
 
 These labels describe a research filter. They cannot establish token safety, fraud or future price direction.
+
+![Quant-Grade · LaunchLens · Listing → Score evidence → Review limits](docs/quant-grade.svg)
 
 ## Explore the saved scan first
 
@@ -36,4 +50,6 @@ Open `/?demo=true` on the local development server. The [scan route](app/api/sca
 
 ---
 
-[RaveBear · Quant-Grade](https://github.com/Quant-Grade) · [Illustrated field guide](https://github.com/Quant-Grade/Quant-Grade/blob/main/projects/README.md)
+Visual Lab tackles the same presentation problem when records are missing from a paper ledger.
+
+**Continue to [Visual Lab](https://github.com/Quant-Grade/QG-Visual-Lab-)** · [All studies](https://github.com/Quant-Grade/Quant-Grade/blob/main/projects/README.md) · [RaveBear](https://github.com/Quant-Grade)

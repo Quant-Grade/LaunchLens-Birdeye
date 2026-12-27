@@ -4,17 +4,15 @@
 
 LaunchLens is a Solana listing research interface. I built the evidence drawer around a basic screening problem. A busy market can have a thin or incomplete sample behind it.
 
-[**Open the source**](components/EvidenceDrawer.tsx) · [Run locally](#explore-the-saved-scan-first)
+[**Open the saved scan instructions**](#explore-the-saved-scan-first) · [Scoring cases](lib/scoring/scoringSmokeTest.ts) · [Evidence drawer](components/EvidenceDrawer.tsx)
 
 ## Activity and confidence can disagree
 
-The data mode travels with the scan. A saved observation can help review yesterday’s result even if the provider cannot answer today. A fixture cannot stand in for a live scan.
+Start with the saved scan. Open one listing and read its warnings before you look at the verdict. A cached observation can help you review a previous scan even if a provider is unavailable today.
 
-![Provider → Scan mode → Evidence → Label. High activity. Thin evidence. Keep the warning.](docs/decision.svg)
+![In the scoring tests the cleaner candidate allows Watch or Caution, low confidence excludes Watch and the weak holder concentration case requires Avoid.](docs/decision.svg)
 
-**Public web app with saved-scan mode.** The examples below can be inspected independently of a live service.
-
-**Check the boundary.** Compare the same card with and without a required response. The question is which limitation reaches the reader, even when the headline score still looks plausible.
+The [scoring smoke cases](lib/scoring/scoringSmokeTest.ts) give you a controlled comparison. **Cleaner watch candidate** allows WATCH or CAUTION. **Low confidence** rules out WATCH. The **Holder concentration weak** case requires AVOID.
 
 ## Read a card
 
